@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@import 'tailwindcss/utilities';
+
+/* Кастомні кольори для футера */
+@theme {
+  --color-burgundy-900: #4a1010;
+  --color-burgundy-800: #5c1515;
+  --color-burgundy-200: #f5d0d0;
+}
